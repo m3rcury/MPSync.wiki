@@ -8,7 +8,7 @@ Like the application and is it useful for you? Help support the development and
 
 The plugin settings are rather simple as can be seen from the below screenshot.
 
-![](MPSync/Wiki/screens/(1) MPSync_settings.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(1)%20MPSync_settings.jpg)
 ![](MPSync/Wiki/screens/(1) MPSync_settings.jpg)
 ![](MPSync/Wiki/screens/(2) MPSync_database_paths.jpg)
 ![](MPSync/Wiki/screens/(3) MPSync_database_advanced_settings.jpg)
