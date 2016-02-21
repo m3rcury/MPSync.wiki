@@ -4,15 +4,15 @@ This plugin give you the facility to set up a folder replication set where you c
 
 Setting up is very simple. To create a new folder set, press this icon ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/MPSync/MPSync/Resources/add.png). A popup will show up where you have to enter the name for this new folder set. The newly created folder set will be displayed in the list.
 
-http://cdbsync-plugin.googlecode.com/svn/wiki/screens/(6)%20MPSync_folder_list.jpg%20MPSync_folder_list.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(6)%20MPSync_folder_list.jpg)
 
 Select the folder set and press this icon ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/MPSync/MPSync/Resources/edit.png) to edit/define the actions to be performed. Once the edit icon is pressed, the following screen will be displayed.
 
-![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(7)%20MPSync_thumbs_paths.jpg%20MPSync_thumbs_paths.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(7)%20MPSync_thumbs_paths.jpg)
 
 Choose the paths, synchronization direction and synchronization action. Once complete, go to the advanced tab and select appropriately, similar to the screen below.
 
-![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(8)%20MPSync_thumbs_advanced_settings.jpg%20MPSync_thumbs_advanced_settings.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(8)%20MPSync_thumbs_advanced_settings.jpg)
 
 If you want to remove a folder set, just select it and press the following icon ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/MPSync/MPSync/Resources/delete.png).
 
