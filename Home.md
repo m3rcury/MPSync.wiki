@@ -9,15 +9,15 @@ Like the application and is it useful for you? Help support the development and
 The plugin settings are rather simple as can be seen from the below screenshot.
 
 ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(1)%20MPSync_settings.jpg)
-![](MPSync/Wiki/screens/(1) MPSync_settings.jpg)
-![](MPSync/Wiki/screens/(2) MPSync_database_paths.jpg)
-![](MPSync/Wiki/screens/(3) MPSync_database_advanced_settings.jpg)
-![](MPSync/Wiki/screens/(4) MPSync_database_other.jpg)
-![](MPSync/Wiki/screens/(5) MPSync_database_watched_status.jpg)
-![](MPSync/Wiki/screens/(6) MPSync_folder_list.jpg)
-![](MPSync/Wiki/screens/(7) MPSync_thumbs_paths.jpg)
-![](MPSync/Wiki/screens/(8) MPSync_thumbs_advanced_settings.jpg)
-![](MPSync/Wiki/screens/(9) MPSync_status.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(1)%20MPSync_settings.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(2)%20MPSync_database_paths.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(3)%20MPSync_database_advanced_settings.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(4)%20MPSync_database_other.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(5)%20MPSync_database_watched_status.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(6)%20MPSync_folder_list.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(7)%20MPSync_thumbs_paths.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(8)%20MPSync_thumbs_advanced_settings.jpg)
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(9)%20MPSync_status.jpg)
 
 The settings will vary depending on the role of the client you are running the plugin on. Let us take the settings on the Master client.
 
@@ -48,4 +48,4 @@ When setting up for the first time, it is suggested that you backup your databas
 
 ## Suggested Setup
 
-http://cdbsync-plugin.googlecode.com/svn/wiki/screens/Suggested%20setup.jpg
+![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/Suggested%20setup.jpg)
