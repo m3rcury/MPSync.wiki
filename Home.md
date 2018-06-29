@@ -10,7 +10,6 @@ MPSync is a new process plugin that allows you to synchronize ALL your MediaPort
 The plugin settings are rather simple as can be seen from the below screenshot.
 
 ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(1)%20MPSync_settings.jpg)
-![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(1)%20MPSync_settings.jpg)
 ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(2)%20MPSync_database_paths.jpg)
 ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(3)%20MPSync_database_advanced_settings.jpg)
 ![](https://raw.githubusercontent.com/m3rcury/MPSync/master/Wiki/screens/(4)%20MPSync_database_other.jpg)
